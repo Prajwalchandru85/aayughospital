@@ -1,0 +1,6 @@
+.main-logo {
+    transform: scale(1.5);
+    transform-origin: left center;
+    position: relative;
+    z-index: 10;
+}
