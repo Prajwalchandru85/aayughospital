@@ -17,140 +17,284 @@
 
 <body>
   <div>
-    <header
-      class="flex items-center gap-3 justify-between py-4 px-4 lg:px-10 xxl:px-20 fixed top-0 left-0 right-0 z-[999] bg-[#07221d]">
-      <div class="flex items-center gap-4 xxl:gap-8">
-        <span class="toggle-btn lg:hidden text-3xl f-center text-red cursor-pointer text-w1">
-          <i class="ph-bold ph-list"></i>
-        </span>
-        <a href="./">
-          <img src="assets/images/logo.png" alt="logo" class="hidden sm:block" />
-          <img src="assets/images/short-logo2.png" alt="logo" class="sm:hidden block h-7" />
-        </a>
-      </div>
-      <nav class="hidden lg:block">
-        <ul class="flex items-center gap-4 xxl:gap-6">
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">HOME
-              </span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
+     <header
+            class="flex items-center gap-3 justify-between py-4 px-4 lg:px-10 xxl:px-20 fixed top-0 left-0 right-0 z-[999] bg-[#07221d]">
+            <div class="flex items-center gap-4 xxl:gap-8">
+                <span class="toggle-btn lg:hidden text-3xl f-center text-red cursor-pointer text-w1">
+                    <i class="ph-bold ph-list"></i>
+                </span>
+                <a href="">
+                    <img src="assets/images/logo.png" alt="logo" class="hidden sm:block main-logo" />
+                    <img src="assets/images/logo.png" alt="logo" class="sm:hidden block h-7" />
+                </a>
             </div>
-            <ul
-              class="bg-primary text-w1 h-[180px] min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto overflow-y-auto">
-              <li class="menu-link">
-                <a href="index.html" class="text-w1 hover:text-gradient duration-500">Home</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="about.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">ABOUT US
-            </a>
-          </li>
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">SERVICES</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="bg-primary text-w1 min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
-              <li class="menu-link">
-                <a href="services.html" class="text-w1 hover:text-gradient duration-500">Services</a>
-              </li>
-              <li class="menu-link">
-                <a href="services-details.html" class="text-w1 hover:text-gradient duration-500 text-nowrap">Services
-                  Details</a>
-              </li>
-            </ul>
-          </li>
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">FACILITIES</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="bg-primary text-w1 min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
-              <li class="menu-link">
-                <a href="project.html" class="text-w1 hover:text-gradient duration-500">Pharmacy</a>
-              </li>
-              <li class="menu-link">
-                <a href="project-details.html" class="text-w1 hover:text-gradient duration-500">Laboratory</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="contact.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">CONTACT
-            </a>
-          </li>
-        </ul>
-      </nav>
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-4 xxl:gap-6">
+                    <li class="menu-link">
+                        <a href="index.html"
+                            class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">HOME</a>
+                    </li>
 
-      <div class="z-20 lg:hidden xl:inline-block">
-        <a href="appointment.html" class="move-btn group">
-          <span class="one bg-gradient flex gap-2"><span class="hidden md:block">BOOK</span> APPOINTMENT</span>
-          <span class="two bg-gradient text-xl md:text-2xl max-xxl:!hidden border-2 border-[#07221d]">
-            <i class="ph ph-arrow-right"></i>
-          </span>
-        </a>
-      </div>
-    </header>
+                    <!-- <li class="dropdown-menus relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-medium leading-[150%]">ABOUT</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div> -->
+                        <!-- <ul
+                            class="bg-primary text-w1 min-w-[200px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Legacy / History</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Mission & Vision</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Management</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Awards</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">CSR</a>
+                            </li>
+                        </ul> -->
+                    <!-- </li> -->
+                     <li>
+  <a href="about.html"
+     class="flex items-center gap-1 text-w1 font-medium leading-[150%] duration-500 hover:text-gradient">
+    ABOUT US
+  </a>
+</li>
 
-    <aside
-      class="mobile-sidebar w-[300px] bg-primary h-screen fixed top-0 left-[-100%] z-[9999] opacity-0 invisible duration-500 p-4 overflow-y-auto">
-      <div class="flex items-center justify-between pb-4 border-b border-b-w1/20">
-        <a href="index.html">
-          <img src="assets/images/logo.png" alt="logo" />
-        </a>
-        <span class="toggle-btn max-lg:block f-center cursor-pointer text-3xl text-w1 hover:text-gradient duration-500">
-          <i class="ph-bold ph-x"></i>
-        </span>
-      </div>
 
-      <nav>
-        <ul class="flex flex-col gap-4 xl:gap-6 py-4">
-          <li class="menu-link">
-            <a href="index.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Home
-            </a>
-          </li>
-          <li class="menu-link">
-            <a href="about.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">About Us
-            </a>
-          </li>
-          <li class="dropdown-menus dropdown-menus-btn relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-semibold leading-[150%]">Services</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
+                    <li class="dropdown-menus relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-medium leading-[150%]">SPECIALTIES</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="bg-primary text-w1 min-w-[200px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                            
+                            <li class="menu-link"><a href="generalmedicine.html"
+                                    class="text-w1 hover:text-gradient duration-500">General Medicine</a></li>
+                            <li class="menu-link"><a href="cardiology.html"
+                                    class="text-w1 hover:text-gradient duration-500">Cardiology</a></li>
+                            <li class="menu-link"><a href="Obstetrics.html"
+                                    class="text-w1 hover:text-gradient duration-500">Obstetrics</a></li>
+                            <li class="menu-link"><a href="orthopedics.html"
+                                    class="text-w1 hover:text-gradient duration-500">Orthopedics</a></li>
+                            <li class="menu-link"><a href="Dermatology.html"
+                                    class="text-w1 hover:text-gradient duration-500">Dermatology</li>
+                            <li class="menu-link"><a href="pediatrics.html"
+                                    class="text-w1 hover:text-gradient duration-500">Pediatrics</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">View All</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-medium leading-[150%]">DOCTORS</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="bg-primary text-w1 min-w-[200px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Find a Doctor</a></li>
+                            <li class="menu-link"><a href="appointment.html"
+                                    class="text-w1 hover:text-gradient duration-500">Book Appointment</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">View Team</a></li>
+                        </ul>
+                    </li>
+
+
+
+                    <li class="dropdown-menus relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-medium leading-[150%]">CHECKUPS</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="bg-primary text-w1 min-w-[200px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Full Body
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Heart
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Women's
+                                    Wellness</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Senior
+                                    Citizen</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="menu-link">
+                        <a href="contact.html"
+                            class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">CONTACT</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="z-20 lg:hidden xl:inline-block">
+                <a href="appointment.html" class="move-btn group">
+                    <span class="one bg-gradient flex gap-2"><span class="hidden md:block">BOOK</span>
+                        APPOINTMENT</span>
+                    <span class="two bg-gradient text-xl md:text-2xl max-xxl:!hidden border-2 border-[#07221d]">
+                        <i class="ph ph-arrow-right"></i>
+                    </span>
+                </a>
             </div>
-            <ul
-              class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
-              <li class="menu-link">
-                <a href="services.html" class="text-w1 hover:text-gradient duration-500">Services</a>
-              </li>
-              <li class="menu-link">
-                <a href="services-details.html" class="text-w1 hover:text-gradient duration-500 text-nowrap">Services
-                  Details</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="contact.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Contact
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </aside>
-  </div>
+        </header>
+
+        <!-- responsive sidebar -->
+        <aside
+            class="mobile-sidebar w-[300px] bg-primary h-screen fixed top-0 left-[-100%] z-[9999] opacity-0 invisible duration-500 p-4 overflow-y-auto">
+            <div class="flex items-center justify-between pb-4 border-b border-b-w1/20">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="logo" />
+                </a>
+                <span
+                    class="toggle-btn max-lg:block f-center cursor-pointer text-3xl text-w1 hover:text-gradient duration-500">
+                    <i class="ph-bold ph-x"></i>
+                </span>
+            </div>
+
+            <nav>
+                <ul class="flex flex-col gap-4 xl:gap-6 py-4">
+                    <li class="menu-link">
+                        <a href="index.html"
+                            class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Home</a>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">About</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Legacy / History</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Mission & Vision</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Management</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Awards</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">CSR</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Specialties</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="services-details.html"
+                                    class="text-w1 hover:text-gradient duration-500">Cardiology</a></li>
+                            <li class="menu-link"><a href="#"
+                                    class="text-w1 hover:text-gradient duration-500">Obstetrics</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">Orthopedics</a></li>
+                            <li class="menu-link"><a href="#"
+                                    class="text-w1 hover:text-gradient duration-500">Dermatology</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">Pediatrics</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">View All</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Doctors</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Find a Doctor</a></li>
+                            <li class="menu-link"><a href="appointment.html"
+                                    class="text-w1 hover:text-gradient duration-500">Book Appointment</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">View Team</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Patients</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Admission
+                                    Guide</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Insurance
+                                    / TPA</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Visiting
+                                    Hours</a></li>
+                            <li class="menu-link"><a href="price.html"
+                                    class="text-w1 hover:text-gradient duration-500">Room Rates</a></li>
+                            <li class="menu-link"><a href="contact.html"
+                                    class="text-w1 hover:text-gradient duration-500">Feedback</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Checkups</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Full Body
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Heart
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Women's
+                                    Wellness</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Senior
+                                    Citizen</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="menu-link">
+                        <a href="contact.html"
+                            class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+    </div>
 
   <main class="relative">
-    <div
+    <!-- <div
       class="absolute top-0 left-10 sm:left-20 md:left-30 lg:left-40 h-full w-px bg-w3/10 md:bg-w3 z-[-2] overflow-hidden">
       <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
       <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
@@ -161,7 +305,7 @@
       <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
       <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
       <div class="moving-line3 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
-    </div>
+    </div> -->
 
     <div class="h-[280px] sm:h-[300px] md:h-[376px] effect1 f-center pt-10">
       <div>
@@ -827,7 +971,7 @@
       <div
         class="flex flex-wrap items-center gap-3 justify-center xs:justify-between bg-gradient py-3 md:py-6 px-4 md:px-10 xl:px-20">
         <p class="text-primary lg:text-lg order-1 xs:order-0">
-          Copyright @ 2025
+          Copyright @ 2026
           <a href="javascript:void(0)" class="hover:font-semibold duration-300">Aayug Hospital</a>
         </p>
         <p class="text-primary lg:text-lg text-center">

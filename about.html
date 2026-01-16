@@ -20,204 +20,383 @@
 
 <body>
   <div>
-    <header
-      class="flex items-center gap-3 justify-between py-4 px-4 lg:px-10 xxl:px-20 fixed top-0 left-0 right-0 z-[999] bg-[#07221d]">
-      <div class="flex items-center gap-4 xxl:gap-8">
+     <header class="flex items-center gap-3 justify-between py-6 px-4 lg:px-10 xxl:px-20 fixed top-0 left-0 right-0 z-[999] bg-[#07221d]">
+    <div class="flex items-center gap-4 xxl:gap-8">
         <span class="toggle-btn lg:hidden text-3xl f-center text-red cursor-pointer text-w1">
-          <i class="ph-bold ph-list"></i>
+            <i class="ph-bold ph-list"></i>
         </span>
-        <a href="./">
-          <img src="assets/images/logo.png" alt="logo" class="hidden sm:block" />
-          <img src="assets/images/short-logo2.png" alt="logo" class="sm:hidden block h-7" />
-        </a>
-      </div>
-      <nav class="hidden lg:block">
-        <ul class="flex items-center gap-4 xxl:gap-6">
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">HOME
-              </span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="bg-primary text-w1 h-[180px] min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto overflow-y-auto">
-              <li class="menu-link">
-                <a href="index.html" class="text-w1 hover:text-gradient duration-500">Home</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="about.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">ABOUT US
-            </a>
-          </li>
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">SERVICES</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="bg-primary text-w1 min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
-              <li class="menu-link">
-                <a href="services.html" class="text-w1 hover:text-gradient duration-500">Services</a>
-              </li>
-              <li class="menu-link">
-                <a href="services-details.html" class="text-w1 hover:text-gradient duration-500 text-nowrap">Services
-                  Details</a>
-              </li>
-            </ul>
-          </li>
-          <li class="dropdown-menus relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-medium leading-[150%]">FACILITIES</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="bg-primary text-w1 min-w-[150px] border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
-              <li class="menu-link">
-                <a href="project.html" class="text-w1 hover:text-gradient duration-500">Pharmacy</a>
-              </li>
-              <li class="menu-link">
-                <a href="project-details.html" class="text-w1 hover:text-gradient duration-500">Laboratory</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="contact.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%]">CONTACT
-            </a>
-          </li>
-        </ul>
-      </nav>
-
-      <div class="z-20 lg:hidden xl:inline-block">
-        <a href="appointment.html" class="move-btn group">
-          <span class="one bg-gradient flex gap-2"><span class="hidden md:block">BOOK</span> APPOINTMENT</span>
-          <span class="two bg-gradient text-xl md:text-2xl max-xxl:!hidden border-2 border-[#07221d]">
-            <i class="ph ph-arrow-right"></i>
-          </span>
-        </a>
-      </div>
-    </header>
-
-    <aside
-      class="mobile-sidebar w-[300px] bg-primary h-screen fixed top-0 left-[-100%] z-[9999] opacity-0 invisible duration-500 p-4 overflow-y-auto">
-      <div class="flex items-center justify-between pb-4 border-b border-b-w1/20">
         <a href="index.html">
-          <img src="assets/images/logo.png" alt="logo" />
+            <img src="assets/images/logo.png" alt="logo" class="hidden sm:block main-logo h-12 lg:h-14 w-auto" />
+            <img src="assets/images/logo.png" alt="logo" class="sm:hidden block h-10" />
         </a>
-        <span class="toggle-btn max-lg:block f-center cursor-pointer text-3xl text-w1 hover:text-gradient duration-500">
-          <i class="ph-bold ph-x"></i>
-        </span>
-      </div>
+    </div>
+    <nav class="hidden lg:block">
+        <ul class="flex items-center gap-4 xxl:gap-6">
+            <li class="menu-link">
+                <a href="index.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%] text-base">HOME</a>
+            </li>
 
-      <nav>
-        <ul class="flex flex-col gap-4 xl:gap-6 py-4">
-          <li class="menu-link">
-            <a href="index.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Home
-            </a>
-          </li>
-          <li class="menu-link">
-            <a href="about.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">About Us
-            </a>
-          </li>
-          <li class="dropdown-menus dropdown-menus-btn relative group">
-            <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
-              <span class="duration-500 font-semibold leading-[150%]">Services</span>
-              <span class="f-center group-hover:rotate-180 duration-500">
-                <i class="ph-bold ph-caret-down"></i>
-              </span>
-            </div>
-            <ul
-              class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
-              <li class="menu-link">
-                <a href="services.html" class="text-w1 hover:text-gradient duration-500">Services</a>
-              </li>
-              <li class="menu-link">
-                <a href="services-details.html" class="text-w1 hover:text-gradient duration-500 text-nowrap">Services
-                  Details</a>
-              </li>
-            </ul>
-          </li>
-          <li class="menu-link">
-            <a href="contact.html" class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Contact
-            </a>
-          </li>
+            <li>
+                <a href="about.html" class="flex items-center gap-1 text-w1 font-medium leading-[150%] duration-500 hover:text-gradient text-base">
+                    ABOUT US
+                </a>
+            </li>
+
+            <li class="dropdown-menus relative group">
+                <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                    <span class="duration-500 font-medium leading-[150%] text-base">SPECIALTIES</span>
+                    <span class="f-center group-hover:rotate-180 duration-500">
+                        <i class="ph-bold ph-caret-down"></i>
+                    </span>
+                </div>
+                <ul class="bg-primary text-w1 min-w-[240px] w-max max-h-[300px] overflow-y-auto border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                    <li class="menu-link whitespace-nowrap"><a href="generalmedicine.html" class="text-w1 hover:text-gradient duration-500">General Medicine</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="cardiology.html" class="text-w1 hover:text-gradient duration-500">Cardiology</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="obstetrics.html" class="text-w1 hover:text-gradient duration-500">Obstetrics</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="orthopedics.html" class="text-w1 hover:text-gradient duration-500">Orthopedics</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="dermatology.html" class="text-w1 hover:text-gradient duration-500">Dermatology</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="pediatrics.html" class="text-w1 hover:text-gradient duration-500">Pediatrics</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="urology.html" class="text-w1 hover:text-gradient duration-500">Urology</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="lapro.html" class="text-w1 hover:text-gradient duration-500">Laparoscopic Surgery</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="respiratory.html" class="text-w1 hover:text-gradient duration-500">Respiratory Medicine</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="diabetology.html" class="text-w1 hover:text-gradient duration-500">Diabetology</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="plastic.html" class="text-w1 hover:text-gradient duration-500">Plastic Surgery</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown-menus relative group">
+                <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                    <span class="duration-500 font-medium leading-[150%] text-base">DOCTORS</span>
+                    <span class="f-center group-hover:rotate-180 duration-500">
+                        <i class="ph-bold ph-caret-down"></i>
+                    </span>
+                </div>
+                <ul class="bg-primary text-w1 min-w-[200px] w-max border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                    <li class="menu-link whitespace-nowrap"><a href="team.html" class="text-w1 hover:text-gradient duration-500">Find a Doctor</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="appointment.html" class="text-w1 hover:text-gradient duration-500">Book Appointment</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="team.html" class="text-w1 hover:text-gradient duration-500">View Team</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown-menus relative group">
+                <div class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                    <span class="duration-500 font-medium leading-[150%] text-base">CHECKUPS</span>
+                    <span class="f-center group-hover:rotate-180 duration-500">
+                        <i class="ph-bold ph-caret-down"></i>
+                    </span>
+                </div>
+                <ul class="bg-primary text-w1 min-w-[200px] w-max border border-primary/50 px-3 md:px-5 py-2 md:py-3 rounded flex flex-col gap-1 absolute z-[999] left-2 top-[100%] invisible group-hover:visible opacity-0 group-hover:opacity-100 translate-y-8 group-hover:translate-y-0 scale-75 group-hover:scale-100 duration-500 pointer-events-none group-hover:pointer-events-auto">
+                    <li class="menu-link whitespace-nowrap"><a href="#" class="text-w1 hover:text-gradient duration-500">Full Body Check</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="#" class="text-w1 hover:text-gradient duration-500">Heart Check</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="#" class="text-w1 hover:text-gradient duration-500">Women's Wellness</a></li>
+                    <li class="menu-link whitespace-nowrap"><a href="#" class="text-w1 hover:text-gradient duration-500">Senior Citizen</a></li>
+                </ul>
+            </li>
+
+            <li class="menu-link">
+                <a href="contact.html" class="text-w1 hover:text-gradient duration-500 font-medium leading-[150%] text-base">CONTACT</a>
+            </li>
         </ul>
-      </nav>
-    </aside>
-  </div>
+    </nav>
 
-  <main class="relative">
-    <div
-      class="absolute top-0 left-10 sm:left-20 md:left-30 lg:left-40 h-full w-px bg-w3/10 md:bg-w3 z-[-2] overflow-hidden">
-      <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
-      <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
-      <div class="moving-line3 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+    <div class="z-20 lg:hidden xl:inline-block">
+        <a href="appointment.html" class="move-btn group">
+            <span class="one bg-gradient flex gap-2"><span class="hidden md:block">BOOK</span> APPOINTMENT</span>
+            <span class="two bg-gradient text-xl md:text-2xl max-xxl:!hidden border-2 border-[#07221d]">
+                <i class="ph ph-arrow-right"></i>
+            </span>
+        </a>
     </div>
-    <div
-      class="absolute top-0 right-10 sm:right-20 md:right-30 lg:right-40 h-full w-px bg-w3/10 md:bg-w3 z-[-2] overflow-hidden">
-      <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
-      <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
-      <div class="moving-line3 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+</header>
+
+        <!-- responsive sidebar -->
+        <aside
+            class="mobile-sidebar w-[300px] bg-primary h-screen fixed top-0 left-[-100%] z-[9999] opacity-0 invisible duration-500 p-4 overflow-y-auto">
+            <div class="flex items-center justify-between pb-4 border-b border-b-w1/20">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="logo" />
+                </a>
+                <span
+                    class="toggle-btn max-lg:block f-center cursor-pointer text-3xl text-w1 hover:text-gradient duration-500">
+                    <i class="ph-bold ph-x"></i>
+                </span>
+            </div>
+
+            <nav>
+                <ul class="flex flex-col gap-4 xl:gap-6 py-4">
+                    <li class="menu-link">
+                        <a href="index.html"
+                            class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Home</a>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">About</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Legacy / History</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Mission & Vision</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Management</a></li>
+                            <li class="menu-link"><a href="about.html"
+                                    class="text-w1 hover:text-gradient duration-500">Awards</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">CSR</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Specialties</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="services-details.html"
+                                    class="text-w1 hover:text-gradient duration-500">Cardiology</a></li>
+                            <li class="menu-link"><a href="#"
+                                    class="text-w1 hover:text-gradient duration-500">Obstetrics</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">Orthopedics</a></li>
+                            <li class="menu-link"><a href="#"
+                                    class="text-w1 hover:text-gradient duration-500">Dermatology</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">Pediatrics</a></li>
+                            <li class="menu-link"><a href="services.html"
+                                    class="text-w1 hover:text-gradient duration-500">View All</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Doctors</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">Find a Doctor</a></li>
+                            <li class="menu-link"><a href="appointment.html"
+                                    class="text-w1 hover:text-gradient duration-500">Book Appointment</a></li>
+                            <li class="menu-link"><a href="team.html"
+                                    class="text-w1 hover:text-gradient duration-500">View Team</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Patients</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Admission
+                                    Guide</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Insurance
+                                    / TPA</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Visiting
+                                    Hours</a></li>
+                            <li class="menu-link"><a href="price.html"
+                                    class="text-w1 hover:text-gradient duration-500">Room Rates</a></li>
+                            <li class="menu-link"><a href="contact.html"
+                                    class="text-w1 hover:text-gradient duration-500">Feedback</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown-menus dropdown-menus-btn relative group">
+                        <div
+                            class="flex items-center justify-between gap-1 cursor-pointer group text-w1 group-hover:text-gradient">
+                            <span class="duration-500 font-semibold leading-[150%]">Checkups</span>
+                            <span class="f-center group-hover:rotate-180 duration-500">
+                                <i class="ph-bold ph-caret-down"></i>
+                            </span>
+                        </div>
+                        <ul
+                            class="dropdown bg-primary2 text-base font-medium h-0 rounded-lg ml-2 flex flex-col gap-1 invisible opacity-0 duration-500 !px-3">
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Full Body
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Heart
+                                    Check</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Women's
+                                    Wellness</a></li>
+                            <li class="menu-link"><a href="#" class="text-w1 hover:text-gradient duration-500">Senior
+                                    Citizen</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="menu-link">
+                        <a href="contact.html"
+                            class="text-w1 hover:text-gradient duration-500 font-semibold leading-[150%]">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
     </div>
+
+    <main class="relative">
+        <!-- <div
+            class="absolute top-0 left-10 sm:left-20 md:left-30 lg:left-40 h-full w-px bg-w3/10  md:bg-w3 z-[-2] overflow-hidden">
+            <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+            <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+            <div class="moving-line3 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+        </div>
+        <div
+            class="absolute top-0 right-10 sm:right-20 md:right-30 lg:right-40 h-full w-px bg-w3/10  md:bg-w3 z-[-2] overflow-hidden">
+            <div class="moving-line2 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+            <div class="moving-line absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+            <div class="moving-line3 absolute top-0 left-0 w-px h-10 bg-primary z-[-1] rounded-full"></div>
+        </div> -->
+
+
+        <!-- banner  -->
+        <section
+            class="h-[500px] md:h-[600px] lg:h-[820px] xl:h-[920px] w-full lg:rounded-b-[100px] effect1 relative overflow-hidden">
+            <div class="pt-20 lg:pt-[120px]">
+                <div class="swiper banner-slider smooth !py-3 lg:!py-6">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide !w-auto">
+                            <h2
+                                class="text-nowrap text-w1/10 text-6xl md:text-[100px] lg:text-[120px] xl:text-[180px] uppercase">
+                                WELCOME TO AAYUG MULTI SPECIALITY HOSPITAL
+                            </h2>
+                        </div>
+                        <div class="swiper-slide !w-auto">
+                            <h2
+                                class="text-nowrap text-w1/10 text-6xl md:text-[100px] lg:text-[120px] xl:text-[180px] uppercase">
+                                WELCOME TO AAYUG MULTI SPECIALITY HOSPITAL
+                            </h2>
+                        </div>
+                        <div class="swiper-slide !w-auto">
+                            <h2
+                                class="text-nowrap text-w1/10 text-6xl md:text-[100px] lg:text-[120px] xl:text-[180px] uppercase">
+                                WELCOME TO AAYUG MULTI SPECIALITY HOSPITAL
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden lg:block w-[1400px] absolute bottom-0 left-1/2 transform -translate-x-1/2 z-10">
+                <img src="assets/images/banner/docbanner.png" alt="doctors" />
+            </div>
+
+            <div class="max-w-[266px] max-md:pl-6 md:absolute bottom-24 left-12 z-12">
+                <div class="flex items-center">
+                    <img src="./assets/images/buyer/buyer1.png" alt="buyer" class="size-10 rounded-full" />
+                    <img src="./assets/images/buyer/buyer2.png" alt="buyer" class="size-10 rounded-full -ml-2" />
+                    <img src="./assets/images/buyer/buyer3.png" alt="buyer" class="size-10 rounded-full -ml-2" />
+                </div>
+                <h3 class="text-w1 display-3 mt-2 md:mt-4 mb-2 md:mb-3">
+                    <span class="odometer odo-font" data-counter-value="100">0</span>
+                    <span class="">%</span>
+                </h3>
+                <p class="text-w1 l-text">
+                    Nurturing long lasting relationships with patients.
+                </p>
+            </div>
+
+            <div class="max-w-[326px] max-md:pl-6 md:absolute bottom-24 right-20 z-12 max-md:mt-5">
+                <p class="text-w1 l-text">
+                    A 25-bed NABH accredited centre delivering compassionate, affordable,
+                    and quality medical care. We ensure
+                </p>
+                <div class="z-20 inline-block mt-4 md:mt-8">
+                    <a href="appointment.html" class="move-btn group">
+                        <span class="one bg-w1">BOOK APPOINTMENT</span>
+                        <span class="two bg-w1 text-xl md:text-2xl border-2 border-primary">
+                            <i class="ph ph-arrow-right"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
     <section class="pt-28 md:pt-36 lg:pt-[200px]">
-      <div class="container grid lg:grid-cols-2 gap-8 xl:gap-15 items-center">
-        <div class="w-full rounded-xl relative overflow-hidden">
-          <img src="assets/images/about/about.png" alt="about"
-            class="h-[250px] sm:h-[300px] md:h-[400px] lg:h-[561px] w-full object-cover rounded-xl" />
+  <div class="container grid lg:grid-cols-2 gap-8 xl:gap-15 items-center">
 
-          <div class="outside-tr-bl-curve absolute bottom-0 right-0">
-            <div class="bg-w1 p-2 lg:p-3 rounded-tl-xl card-shape-step">
-              <a href="about.html" class="move-btn z-10 group relative">
-                <span class="one bg-gradient flex gap-2">About Us</span>
-                <span class="two bg-gradient text-xl md:text-2xl border-2 border-w1">
-                  <i class="ph ph-arrow-right"></i>
-                </span>
-              </a>
-            </div>
-          </div>
+    <!-- Image block remains unchanged -->
+    <div class="w-full rounded-xl relative overflow-hidden">
+      <img src="assets/images/about/about.png" alt="Aayug Multi Speciality Hospital AECS Layout"
+        class="h-[250px] sm:h-[300px] md:h-[400px] lg:h-[561px] w-full object-cover rounded-xl" />
+
+      <div class="outside-tr-bl-curve absolute bottom-0 right-0">
+        <div class="bg-w1 p-2 lg:p-3 rounded-tl-xl card-shape-step">
+          <a href="about.html" class="move-btn z-10 group relative">
+            <span class="one bg-gradient flex gap-2">About Us</span>
+            <span class="two bg-gradient text-xl md:text-2xl border-2 border-w1">
+              <i class="ph ph-arrow-right"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content updated -->
+    <div>
+      <span class="flex gap-2 items-center">
+        <span class="w-10 h-[2px] block bg-primary"></span>
+        <span class="visible-slowly-right sec-title">
+          Our Journey & Commitment to Care
+        </span>
+      </span>
+
+      <h2 class="display-3 mt-2 md:mt-4">
+        Compassionate Healthcare, Close to Home
+      </h2>
+
+      <p class="text-base md:text-lg text-b3 mt-3 md:mt-6">
+        <strong>Aayug Multi Speciality Hospital</strong>, located in the heart of <strong>AECS Layout</strong>,
+        is a patient-centric multi-speciality healthcare facility spread across <strong>12,000 sq. ft.</strong>
+        Designed and managed by experienced medical professionals, the hospital delivers accurate diagnosis,
+        ethical treatment, and personalised care under one roof.
+        <br><br>
+        With a strong belief in preserving the <strong>humane touch in medicine</strong>, we ensure that every patient
+        receives individual attention — something often missing in large corporate hospitals.
+        Our approach focuses on early diagnosis, correct treatment, and faster recovery,
+        all at an <strong>affordable and transparent cost</strong>.
+      </p>
+
+      <!-- Stats -->
+      <div class="spt-60 flex gap-10 lg:gap-20">
+        <div>
+          <h3 class="display-3 flex gap-1">
+            <span class="odometer odo-font" data-counter-value="300000">0</span>
+            <span>+</span>
+          </h3>
+          <span class="text-base md:text-lg text-b3 mt-2 md:mt-3 block">
+            Outpatients Treated
+          </span>
         </div>
 
         <div>
-          <span class="flex gap-2 items-center">
-            <span class="w-10 h-[2px] block bg-primary"></span>
-            <span class="visible-slowly-right sec-title">About Us</span>
+          <h3 class="display-3 flex gap-1">
+            <span class="odometer odo-font" data-counter-value="4000">0</span>
+            <span>+</span>
+          </h3>
+          <span class="text-base md:text-lg text-b3 mt-2 md:mt-3 block">
+            Successful Surgeries
           </span>
-          <h2 class="display-3 mt-2 md:mt-4">
-            Your Health, Our Concern
-          </h2>
-          <p class="text-base md:text-lg text-b3 mt-3 md:mt-6">
-            Aayug Multi Speciality Hospital is a 25-bed, NABH Entry-Level accredited multi-speciality healthcare centre
-            committed to delivering compassionate, affordable, and quality medical care.
-
-            Backed by a team of experienced doctors, skilled nurses, and dedicated support staff, we ensure personalised
-            attention and holistic healing for every patient.
-          </p>
-          <div class="spt-60 flex gap-10 lg:gap-20">
-            <div>
-              <h3 class="display-3 flex gap-1">
-                <span class="odometer odo-font" data-counter-value="25">0</span>
-                <span>+</span>
-              </h3>
-              <span class="text-base md:text-lg text-b3 mt-2 md:mt-3 block">Hospital Beds</span>
-            </div>
-            <div>
-              <h3 class="display-3 flex gap-1">
-                <span class="odometer odo-font" data-counter-value="24">0</span>
-                <span>/7</span>
-              </h3>
-              <span class="text-base md:text-lg text-b3 mt-2 md:mt-3 block">Emergency Care</span>
-            </div>
-          </div>
         </div>
       </div>
-    </section>
+    </div>
+
+  </div>
+</section>
 
     <section class="bg-secondary spy relative overflow-hidden">
       <div class="container">
@@ -257,8 +436,7 @@
             </div>
             <h3 class="text-3xl font-semibold mb-4 text-b1">Our Mission</h3>
             <p class="text-b1/70 text-lg leading-relaxed">
-              To deliver comprehensive, patient-centric healthcare services with excellence, utilizing state-of-the-art
-              technology and a dedicated team of professionals to improve patient outcomes and quality of life.
+              Aayug Multi Speciality Hospital is dedicated to providing quality patient care with unrelenting attention to clinical excellence and patient safety. By demonstrating unparalleled passion and commitment to those we serve, we assure them the very best health care.
             </p>
           </div>
         </div>
@@ -272,7 +450,7 @@
         </div>
       </div>
     </section>
-
+<!-- 
     <div class="px-4 lg:px-10 xxl:px-20 spb">
       <div class="effect1 spy rounded-[20px] relative">
         <div class="container">
@@ -382,79 +560,525 @@
           <img src="assets/images/about/about-shape2.png" alt="shape" />
         </div>
       </div>
+    </div> -->
+    
+    <!-- Floor Level Section -->
+<section class="pt-28 pb-28">
+  <div class="container">
+    
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto">
+      <span class="flex gap-2 items-center justify-center">
+        <span class="w-10 h-[2px] block bg-primary"></span>
+        <span class="visible-slowly-right sec-title">
+          Facility Layout
+        </span>
+        <span class="w-10 h-[2px] block bg-primary"></span>
+      </span>
+
+      <h2 class="display-3 mt-2 md:mt-4">
+        Floor Level Overview
+      </h2>
+
+      <p class="text-base md:text-lg text-b3 mt-3 md:mt-6">
+        Everything you need to know about our state-of-the-art facility spread across multiple floors,
+        designed for your comfort and comprehensive care.
+      </p>
     </div>
 
-    <section class="spb">
-      <div class="container">
-        <div class="max-w-[746px]">
-          <span class="flex gap-2 items-center">
-            <span class="w-10 h-[2px] block bg-primary"></span>
-            <span class="visible-slowly-right sec-title text-primary">Awards</span>
-          </span>
-          <h2 class="display-3 text-primary mt-2 md:mt-4">
-            Our Commitments & Quality Standards
-          </h2>
-        </div>
+    <!-- Floor Cards Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 md:mt-16">
+      
+      <!-- Basement Floor Card -->
+      <div data-aos="fade-up" data-aos-duration="600" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
 
-        <div class="grid grid-cols-12 gap-6 lg:gap-12 items-center spt-60">
-          <div class="max-lg:hidden col-span-12 lg:col-span-4 relative">
-            <h2 class="stroke-text text-[140px] xl:text-[170px] -rotate-60">
-              NABH
-            </h2>
-            <h2 class="absolute top-2 left-7 text-[140px] xl:text-[170px] -rotate-60">
-              NABH
-            </h2>
+        <div class="relative z-10">
+          <div class="flex items-center gap-2 justify-between mb-3">
             <div>
-              <img src="assets/images/Cricle.png" alt="circle"
-                class="lg:size-26 lg:ml-auto rounded-full circle-animation" />
+              <h3 class="text-4xl md:text-5xl font-bold text-w1 group-hover:text-primary transition-colors duration-500">B</h3>
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500 mt-1">
+                Basement
+              </h4>
             </div>
+            <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+              <i class="ph-fill ph-first-aid-kit"></i>
+            </span>
           </div>
-          <div class="col-span-12 lg:col-start-7 lg:col-end-13">
-            <div class="flex flex-col gap-6 md:gap-12">
-              <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
-                <div>
-                  <span class="text-b2 md:text-lg">Standard 1</span>
-                  <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Rights</span>
-                </div>
-                <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
-                  Patients and their rights are fully respected and protected.
-                </p>
-              </div>
-              <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
-                <div>
-                  <span class="text-b2 md:text-lg">Standard 2</span>
-                  <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Safety</span>
-                </div>
-                <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
-                  Regular disinfection and infection control for a safe
-                  environment.
-                </p>
-              </div>
-              <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
-                <div>
-                  <span class="text-b2 md:text-lg">Standard 3</span>
-                  <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Emergency</span>
-                </div>
-                <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
-                  24/7 emergency care ready with trained doctors and
-                  equipment.
-                </p>
-              </div>
-              <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
-                <div>
-                  <span class="text-b2 md:text-lg">Standard 4</span>
-                  <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Training</span>
-                </div>
-                <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
-                  Staff receive regular training on Standard Operating
-                  Procedures.
-                </p>
-              </div>
+          <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+          
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Out Patient Department (OPD)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Day Care Services</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Reception & Billing</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Patient Waiting Area</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Ground Floor Card -->
+      <div data-aos="fade-up" data-aos-duration="700" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+
+        <div class="relative z-10">
+          <div class="flex items-center gap-2 justify-between mb-3">
+            <div>
+              <h3 class="text-4xl md:text-5xl font-bold text-w1 group-hover:text-primary transition-colors duration-500">GF</h3>
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500 mt-1">
+                Ground Floor
+              </h4>
             </div>
+            <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+              <i class="ph-fill ph-storefront"></i>
+            </span>
+          </div>
+          <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+          
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Coffee Shop & Cafeteria</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">In-House Pharmacy</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Diagnostic Laboratory</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Sample Collection Centre</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Patient Discussion Rooms</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- First Floor Card -->
+      <div data-aos="fade-up" data-aos-duration="800" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+
+        <div class="relative z-10">
+          <div class="flex items-center gap-2 justify-between mb-3">
+            <div>
+              <h3 class="text-4xl md:text-5xl font-bold text-w1 group-hover:text-primary transition-colors duration-500">1F</h3>
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500 mt-1">
+                First Floor
+              </h4>
+            </div>
+            <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+              <i class="ph-fill ph-bed"></i>
+            </span>
+          </div>
+          <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+          
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Inpatient Wards</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Intensive Care Unit (ICU)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Dialysis Center</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">24/7 Nursing Station</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Second Floor Card -->
+      <div data-aos="fade-up" data-aos-duration="600" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+
+        <div class="relative z-10">
+          <div class="flex items-center gap-2 justify-between mb-3">
+            <div>
+              <h3 class="text-4xl md:text-5xl font-bold text-w1 group-hover:text-primary transition-colors duration-500">2F</h3>
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500 mt-1">
+                Second Floor
+              </h4>
+            </div>
+            <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+              <i class="ph-fill ph-heartbeat"></i>
+            </span>
+          </div>
+          <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+          
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Operation Theatres (Minor & Major)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Ultrasound Scan Center</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">X-Ray & Imaging</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">TMT (Treadmill Test)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Physiotherapy Unit</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Neonatal ICU (NICU)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Third Floor Card -->
+      <div data-aos="fade-up" data-aos-duration="700" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+
+        <div class="relative z-10">
+          <div class="flex items-center gap-2 justify-between mb-3">
+            <div>
+              <h3 class="text-4xl md:text-5xl font-bold text-w1 group-hover:text-primary transition-colors duration-500">3F</h3>
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500 mt-1">
+                Third Floor
+              </h4>
+            </div>
+            <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+              <i class="ph-fill ph-buildings"></i>
+            </span>
+          </div>
+          <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+          
+          <ul class="space-y-2">
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Premium Inpatient Wards</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Administrative Offices</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="ph ph-check-circle text-w1 group-hover:text-primary duration-500 mt-1 flex-shrink-0"></i>
+              <span class="l-text text-w1 group-hover:text-primary duration-500">Medical Records Department</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interactive Visual Card -->
+      <div data-aos="fade-up" data-aos-duration="800" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-7 group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+
+        <div class="relative z-10 flex flex-col justify-between h-full">
+          <div>
+            <div class="flex items-center gap-2 justify-between mb-3">
+              <h4 class="visible-slowly-right text-w1 group-hover:text-primary transition-colors duration-500">
+                Need Assistance?
+              </h4>
+              <span class="f-center text-3xl md:text-[40px] text-w1 group-hover:text-primary transition-colors duration-500">
+                <i class="ph-fill ph-info"></i>
+              </span>
+            </div>
+            <div class="border border-dashed border-w1/20 group-hover:border-primary/20 duration-500 my-3 md:my-5"></div>
+            <p class="l-text text-w1 group-hover:text-primary duration-500">
+              Our staff is available 24/7 to guide you to the right department and ensure you receive the care you need.
+            </p>
+          </div>
+          
+          <a href="contact.html" class="btn-primary text-center group-hover:bg-w1 duration-500 block mt-4 md:mt-6">
+            Contact Reception
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Facility Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mt-12 md:mt-16">
+      <!-- <div data-aos="fade-up" data-aos-duration="600" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-6 text-center group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+        
+        <div class="relative z-10">
+          <span class="f-center text-3xl md:text-4xl text-w1 group-hover:text-primary transition-colors duration-500 mb-3">
+            <i class="ph-fill ph-hospital"></i>
+          </span>
+          <h4 class="text-2xl md:text-3xl font-bold text-w1 group-hover:text-primary transition-colors duration-500 mb-1">12,000</h4>
+          <p class="l-text text-w1 group-hover:text-primary duration-500">Sq. Ft. Facility</p>
+        </div>
+      </div> -->
+
+      <!-- <div data-aos="fade-up" data-aos-duration="700" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-6 text-center group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+        
+        <div class="relative z-10">
+          <span class="f-center text-3xl md:text-4xl text-w1 group-hover:text-primary transition-colors duration-500 mb-3">
+            <i class="ph-fill ph-stack"></i>
+          </span>
+          <h4 class="text-2xl md:text-3xl font-bold text-w1 group-hover:text-primary transition-colors duration-500 mb-1">5</h4>
+          <p class="l-text text-w1 group-hover:text-primary duration-500">Floor Levels</p>
+        </div>
+      </div> -->
+
+      <!-- <div data-aos="fade-up" data-aos-duration="800" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-6 text-center group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+        
+        <div class="relative z-10">
+          <span class="f-center text-3xl md:text-4xl text-w1 group-hover:text-primary transition-colors duration-500 mb-3">
+            <i class="ph-fill ph-clock"></i>
+          </span>
+          <h4 class="text-2xl md:text-3xl font-bold text-w1 group-hover:text-primary transition-colors duration-500 mb-1">24/7</h4>
+          <p class="l-text text-w1 group-hover:text-primary duration-500">Available Service</p>
+        </div>
+      </div> -->
+
+      <!-- <div data-aos="fade-up" data-aos-duration="900" data-aos-once="true"
+        class="relative overflow-hidden rounded-[20px] p-4 md:p-6 text-center group">
+        <div class="absolute inset-0 bg-[url('images/card-bg.png')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 effect1 transition-opacity duration-500 group-hover:opacity-0"></div>
+        <div class="absolute inset-0 bg-[rgba(184,255,144,0.9)] transition-opacity duration-300 opacity-0 group-hover:opacity-100"></div>
+        
+        <div class="relative z-10">
+          <span class="f-center text-3xl md:text-4xl text-w1 group-hover:text-primary transition-colors duration-500 mb-3">
+            <i class="ph-fill ph-heartbeat"></i>
+          </span>
+          <h4 class="text-2xl md:text-3xl font-bold text-w1 group-hover:text-primary transition-colors duration-500 mb-1">40+</h4>
+          <p class="l-text text-w1 group-hover:text-primary duration-500">Departments</p>
+        </div>
+      </div>
+    </div> -->
+
+  </div>
+</section>
+
+    
+
+    <section class="spb mt-12 md:mt-20">
+      <div class="container">
+      <div class="max-w-[746px]">
+        <span class="flex gap-2 items-center">
+        <span class="w-10 h-[2px] block bg-primary"></span>
+        <span class="visible-slowly-right sec-title text-primary">Awards</span>
+        </span>
+        <h2 class="display-3 text-primary mt-2 md:mt-4">
+        Our Commitments & Quality Standards
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-12 gap-6 lg:gap-12 items-center spt-60">
+        <div class="max-lg:hidden col-span-12 lg:col-span-4 relative">
+        <h2 class="stroke-text text-[140px] xl:text-[170px] -rotate-60">
+          NABH
+        </h2>
+        <h2 class="absolute top-2 left-7 text-[140px] xl:text-[170px] -rotate-60">
+          NABH
+        </h2>
+        <div>
+          <img src="assets/images/Cricle.png" alt="circle"
+          class="lg:size-26 lg:ml-auto rounded-full circle-animation" />
+        </div>
+        </div>
+        <div class="col-span-12 lg:col-start-7 lg:col-end-13">
+        <div class="flex flex-col gap-6 md:gap-12">
+          <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
+          <div>
+            <span class="text-b2 md:text-lg">Standard 1</span>
+            <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Rights</span>
+          </div>
+          <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
+            Patients and their rights are fully respected and protected.
+          </p>
+          </div>
+          <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
+          <div>
+            <span class="text-b2 md:text-lg">Standard 2</span>
+            <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Safety</span>
+          </div>
+          <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
+            Regular disinfection and infection control for a safe
+            environment.
+          </p>
+          </div>
+          <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
+          <div>
+            <span class="text-b2 md:text-lg">Standard 3</span>
+            <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Emergency</span>
+          </div>
+          <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
+            24/7 emergency care ready with trained doctors and
+            equipment.
+          </p>
+          </div>
+          <div class="flex max-sm:flex-wrap gap-3 md:gap-6 justify-between border-b border-b1/20 pb-4 md:pb-8">
+          <div>
+            <span class="text-b2 md:text-lg">Standard 4</span>
+            <span class="text-b1 text-lg md:text-xl font-medium mt-2 block text-nowrap">Training</span>
+          </div>
+          <p class="max-w-[526px] text-b1 text-xl md:text-2xl font-medium">
+            Staff receive regular training on Standard Operating
+            Procedures.
+          </p>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Leadership / Founders Section -->
+<section class="pt-28 pb-28 bg-w1">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto">
+      <span class="flex items-center justify-center gap-2">
+        <span class="w-10 h-[2px] bg-primary"></span>
+        <span class="sec-title">Leadership</span>
+        <span class="w-10 h-[2px] bg-primary"></span>
+      </span>
+
+      <h2 class="display-3 mt-3">
+        Our Founders
+      </h2>
+
+      <p class="text-base md:text-lg text-b3 mt-4">
+        Meet the visionaries behind Aayug Multi Speciality Hospital, committed to ethical,
+        compassionate, and patient-first healthcare.
+      </p>
+    </div>
+
+    <!-- Founders Grid -->
+    <div class="mt-14 grid lg:grid-cols-2 gap-10 xl:gap-16">
+
+      <!-- Founder 1 -->
+      <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-md transition">
+        <div class="flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+          
+          <!-- Image -->
+          <div class="w-40 h-40 rounded-full overflow-hidden border-4 border-primary/20 shrink-0">
+            <img src="assets/images/team/ladydoc.png"
+              alt="Dr. Gopala Krishnan MS - Chairman and Medical Director"
+              class="w-full h-full object-cover">
+          </div>
+
+          <!-- Content -->
+          <div class="text-center sm:text-left">
+            <h3 class="text-xl md:text-2xl font-semibold text-heading">
+              Dr. Gopala Krishnan, MS
+            </h3>
+            <p class="text-primary font-medium mt-1">
+              Chairman & Medical Director
+            </p>
+
+            <div class="w-12 h-[2px] bg-primary my-4 mx-auto sm:mx-0"></div>
+
+            <p class="text-b3 leading-relaxed">
+              A highly respected consultant physician and diabetologist, Dr. Gopala Krishnan
+              is known for his ethical decision-making and patient-centric approach.
+              His treatments are guided by strong humanitarian values and medical integrity.
+            </p>
           </div>
         </div>
       </div>
-    </section>
+
+      <!-- Founder 2 -->
+      <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-md transition">
+        <div class="flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+
+          <!-- Image -->
+          <div class="w-40 h-40 rounded-full overflow-hidden border-4 border-primary/20 shrink-0">
+            <img src="assets/images/team/ladydoc.png"
+              alt="Mrs. Uma Gopala Krishnan - Managing Director"
+              class="w-full h-full object-cover">
+          </div>
+
+          <!-- Content -->
+          <div class="text-center sm:text-left">
+            <h3 class="text-xl md:text-2xl font-semibold text-heading">
+              Mrs. Uma Gopala Krishnan
+            </h3>
+            <p class="text-primary font-medium mt-1">
+              Managing Director & Partner
+            </p>
+
+            <div class="w-12 h-[2px] bg-primary my-4 mx-auto sm:mx-0"></div>
+
+            <p class="text-b3 leading-relaxed">
+              The administrative backbone of Aayug Hospital, Mrs. Uma Gopala Krishnan has
+              played a key role in its growth from a 5-bed facility to a full-fledged
+              multi-speciality hospital. She holds an MHA from Annamalai University and has
+              completed an entrepreneurship program at IIM Bangalore.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <!-- <div class="mt-14 text-center">
+      <a href="about.html" class="btn-primary inline-flex items-center gap-2">
+        Learn More About Our Journey
+        <i class="ph ph-arrow-right"></i>
+      </a>
+    </div> -->
+
+  </div>
+</section>
+
 
     <section class="spb spt">
       <div class="container bg-secondary rounded-xl relative px-0">
@@ -541,191 +1165,198 @@
   </main>
   <footer class="effect1">
     <div class="spy-60">
-      <div class="swiper footer-slide smooth">
-        <div class="swiper-wrapper flex items-center">
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">EMERGENCY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">PHARMACY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">LABORATORY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">DIAGNOSTICS</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">EMERGENCY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">PHARMACY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">LABORATORY</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
-          <div class="swiper-slide !w-auto">
-            <h3 class="text-[50px] text-w1">DIAGNOSTICS</h3>
-          </div>
-          <div class="swiper-slide !w-auto">
-            <img src="assets/images/flower.png" alt="flower" class="size-10 rounded-full" />
-          </div>
+        <div class="swiper footer-slide smooth">
+            <div class="swiper-wrapper flex items-center">
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">EMERGENCY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">PHARMACY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">LABORATORY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">DIAGNOSTICS</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">EMERGENCY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">PHARMACY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">LABORATORY</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <h3 class="text-[50px] text-w1">DIAGNOSTICS</h3>
+                </div>
+                <div class="swiper-slide !w-auto">
+                    <img src="assets/images/flower.png" alt="icon" class="size-10 rounded-full" />
+                </div>
+            </div>
         </div>
-      </div>
     </div>
 
-    <div class="container bg-w1/5 border border-w1/10 rounded-t-4xl md:rounded-t-[60px] spt px-0">
-      <div class="grid grid-cols-12 gap-6 xl:gap-10 px-4 md:px-10 xl:px-20">
-        <div class="col-span-12 sm:col-span-6 lg:col-span-4">
-          <h2
-            class="text-4xl font-bold leading-tight md:text-6xl lg:text-[70px] xl:text-[96px] xxl:text-[120px] text-w1">
-            AAY<span class="text-gradient">UG</span>
-          </h2>
-        </div>
-        <div class="col-span-12 sm:col-span-6 lg:col-span-3 xl:col-span-3">
-          <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-8">
-            Stay Connected
-          </h3>
-          <p class="text-w1 lg:text-lg">
-            Aayug is a 25-bed NABH accredited multi-speciality centre.
-          </p>
-          <form
-            class="flex items-center gap-2 justify-between mt-6 lg:mt-12 bg-w1 pl-2 md:pl-4 py-1 md:py-2 pr-1 md:pr-2 rounded">
-            <input type="email" required placeholder="Enter your email" class="w-full bg-w1" />
-            <button class="size-8 sm:size-10 shrink-0 f-center rounded bg-gradient text-xl">
-              <i class="ph ph-paper-plane-tilt"></i>
-            </button>
-          </form>
-        </div>
-        <div class="col-span-12 sm:col-span-6 lg:col-span-2 xl:col-span-2">
-          <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-8">
-            Quick Links
-          </h3>
-          <ul class="flex flex-col gap-2 md:gap-4">
-            <li>
-              <a href="about.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">About Us</a>
-            </li>
-            <li>
-              <a href="team.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Our Doctors</a>
-            </li>
-            <li>
-              <a href="services.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Health
-                Packages</a>
-            </li>
-            <li>
-              <a href="contact.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Contact Us</a>
-            </li>
-          </ul>
-        </div>
-        <div class="col-span-12 sm:col-span-6 lg:col-span-3 xl:col-span-3">
-          <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-8">
-            Departments
-          </h3>
-          <ul class="flex flex-col gap-2 md:gap-4">
-            <li>
-              <a href="services.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">General Medicine
-                Care</a>
-            </li>
-            <li>
-              <a href="services.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Mother & Child
-                Care</a>
-            </li>
-            <li>
-              <a href="services.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Orthopedic
-                Surgery</a>
-            </li>
-            <li>
-              <a href="services.html"
-                class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Laparoscopic
-                Surgery</a>
-            </li>
-          </ul>
-        </div>
-      </div>
+    <div class="container bg-w1/5 border border-w1/10 rounded-t-4xl md:rounded-t-[60px] pt-10 md:pt-16 px-0">
+        <div class="grid grid-cols-12 gap-6 xl:gap-10 px-4 md:px-10 xl:px-20 pb-10 md:pb-12">
+            <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+                <div class="flex items-center mb-6 pb-4 pt-2">
+                    <img src="assets/images/logo.png" alt="Aayug Hospital Logo" class="h-16 md:h-20 lg:h-24 w-auto" />
+                </div>
+                <div class="pb-4">
+                    <p class="text-w1 lg:text-lg mb-4">
+                        Aayug is a 25-bed NABH accredited multi-speciality centre delivering compassionate, affordable, and quality medical care with 24/7 Emergency, Pharmacy & Lab services.
+                    </p>
+                    <!-- <p class="text-w1/80 mb-4">
+                        Our experienced team of doctors, skilled nurses, and dedicated support staff ensure personalized attention and holistic healing for every patient.
+                    </p>
+                    <p class="text-w1/70 text-sm lg:text-base">
+                        Located in AECS Layout, Bengaluru - committed to nurturing long-lasting relationships with our patients and their families.
+                    </p> -->
+                </div>
+            </div>
+            
+            <div class="col-span-6 sm:col-span-6 lg:col-span-3">
+                <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-6">
+                    Quick Links
+                </h3>
+                <ul class="flex flex-col gap-2 md:gap-3">
+                    <li>
+                        <a href="index.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Home</a>
+                    </li>
+                    <li>
+                        <a href="about.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">About Us</a>
+                    </li>
+                    <li>
+                        <a href="team.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Our Doctors</a>
+                    </li>
+                    <li>
+                        <a href="appointment.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Book Appointment</a>
+                    </li>
+                    <li>
+                        <a href="" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Checkups</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="col-span-6 sm:col-span-6 lg:col-span-3">
+                <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-6">
+                    Departments
+                </h3>
+                <ul class="flex flex-col gap-2 md:gap-3">
+                    <li>
+                        <a href="generalmedicine.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">General Medicine</a>
+                    </li>
+                    <li>
+                        <a href="cardiology.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Cardiology</a>
+                    </li>
+                    <li>
+                        <a href="obstetrics.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Obstetrics</a>
+                    </li>
+                    <li>
+                        <a href="orthopedics.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Orthopedics</a>
+                    </li>
+                    <li>
+                        <a href="pediatrics.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Pediatrics</a>
+                    </li>
+                    <li>
+                        <a href="lapro.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Laparoscopic Surgery</a>
+                    </li>
+                    <li>
+                        <a href="dermatology.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Dermatology</a>
+                    </li>
+                    <li>
+                        <a href="urology.html" class="lg:text-lg text-w1 hover:text-gradient hover:ml-1 leading-[150%] duration-300">Urology</a>
+                    </li>
+                </ul>
+            </div>
+            
+           <div class="col-span-12 lg:col-span-3">
+  <h3 class="visible-slowly-right text-w1 font-medium mb-4 lg:mb-6">
+    Find Us
+  </h3>
 
-      <div class="flex flex-wrap gap-5 justify-between spt spb-60 px-4 md:px-10 xl:px-20 relative overflow-hidden">
-        <div class="relative z-2">
-          <a href="tel:+919844349357"
-            class="text-lg md:text-xl lg:text-2xl font-medium text-w1 hover:text-gradient duration-300 mb-3 lg:mb-5 block">+91
-            98443 49357</a>
-          <a href="mailto:reach@aayug.in"
-            class="text-lg md:text-xl lg:text-2xl font-medium text-w1 hover:text-gradient duration-300">reach@aayug.in</a>
-        </div>
-        <div class="relative z-2">
-          <h4 class="text-lg md:text-xl lg:text-2xl font-medium text-w1 mb-3 md:mb-5">
-            Bengaluru
-          </h4>
-          <h4 class="text-lg md:text-xl lg:text-2xl font-medium text-w1">
-            #477, AECS Layout, B'lore - 37
-          </h4>
-        </div>
-        <div class="relative z-2">
-          <h4 class="text-lg md:text-xl lg:text-2xl font-medium text-w1 mb-3 md:mb-5">
-            Follow Us
-          </h4>
-          <div class="flex gap-2 md:gap-4 items-center">
-            <a href="javascript:void(0)" class="text-xl md:text-2xl text-w1 hover:text-gradient duration-300 f-center">
-              <i class="ph-fill ph-facebook-logo"></i>
-            </a>
-            <a href="javascript:void(0)" class="text-xl md:text-2xl text-w1 hover:text-gradient duration-300 f-center">
-              <i class="ph-fill ph-instagram-logo"></i>
-            </a>
-            <a href="javascript:void(0)" class="text-xl md:text-2xl text-w1 hover:text-gradient duration-300 f-center">
-              <i class="ph-fill ph-twitter-logo"></i>
-            </a>
-            <a href="javascript:void(0)" class="text-xl md:text-2xl text-w1 hover:text-gradient duration-300 f-center">
-              <i class="ph-fill ph-linkedin-logo"></i>
-            </a>
-          </div>
+  <div class="w-full h-[250px] md:h-[300px] lg:h-[350px] rounded overflow-hidden mb-4">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.123!2d77.712!3d12.987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAwJzAwLjAiTiA3N8KwNDInNDUuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+      class="w-full h-full border-0"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
         </div>
 
-        <h2
-          class="stroke-text2 text-nowrap md:text-[100px] xl:text-[200px] xxl:text-[300px] absolute -bottom-15 left-1/2 -translate-x-1/2 z-1">
-          AAYUG
-        </h2>
-      </div>
+        <div class="flex flex-wrap gap-6 justify-between items-start py-8 md:py-10 px-4 md:px-10 xl:px-20 border-t border-w1/10 relative overflow-hidden">
+            <div class="relative z-2">
+                <h4 class="text-lg md:text-xl font-medium text-w1 mb-3">Contact</h4>
+                <a href="tel:+919844349357" class="text-lg text-w1 hover:text-gradient duration-300 block mb-2">+91 98443 49357</a>
+                <a href="mailto:reach@aayug.in" class="text-lg text-w1 hover:text-gradient duration-300 block mb-2">reach@aayug.in</a>
+                <p class="text-lg text-w1">#477, AECS Layout, B'lore - 37</p>
+            </div>
+            
+            <div class="relative z-2">
+                <h4 class="text-lg md:text-xl font-medium text-w1 mb-3">Follow Us</h4>
+                <div class="flex gap-3 items-center">
+                    <a href="javascript:void(0)" class="text-2xl text-w1 hover:text-gradient duration-300 f-center">
+                        <i class="ph-fill ph-facebook-logo"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="text-2xl text-w1 hover:text-gradient duration-300 f-center">
+                        <i class="ph-fill ph-instagram-logo"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="text-2xl text-w1 hover:text-gradient duration-300 f-center">
+                        <i class="ph-fill ph-twitter-logo"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="text-2xl text-w1 hover:text-gradient duration-300 f-center">
+                        <i class="ph-fill ph-linkedin-logo"></i>
+                    </a>
+                </div>
+            </div>
 
-      <div
-        class="flex flex-wrap items-center gap-3 justify-center xs:justify-between bg-gradient py-3 md:py-6 px-4 md:px-10 xl:px-20">
-        <p class="text-primary lg:text-lg order-1 xs:order-0">
-          Copyright @ 2025
-          <a href="javascript:void(0)" class="hover:font-semibold duration-300">Aayug Hospital</a>
-        </p>
-        <p class="text-primary lg:text-lg text-center">
-          Designed By
-          <a href="javascript:void(0)" class="hover:font-semibold duration-300">UIAXIS</a>
-        </p>
-      </div>
+            <h2 class="stroke-text2 text-nowrap md:text-[100px] xl:text-[150px] absolute -bottom-10 left-1/2 -translate-x-1/2 z-1 opacity-50">
+                AAYUG
+            </h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 justify-center xs:justify-between bg-gradient py-3 md:py-5 px-4 md:px-10 xl:px-20">
+            <p class="text-primary lg:text-lg order-1 xs:order-0">
+                Copyright @ 2026
+                <a href="javascript:void(0)" class="hover:font-semibold duration-300">Aayug Hospital</a>
+            </p>
+            <p class="text-primary lg:text-lg text-center">
+                Designed By
+                <a href="javascript:void(0)" class="hover:font-semibold duration-300">Lil Triangle</a>
+            </p>
+        </div>
     </div>
-  </footer>
+</footer>
+
 
   <button
     class="scrollToTop fixed bottom-2 md:bottom-5 right-2 md:right-5 z-[999] size-9 md:size-10 rounded-full bg-gradient text-primary shadow-lg hidden f-center hover:bg-primary2 duration-300">
